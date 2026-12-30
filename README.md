@@ -1,6 +1,6 @@
 # ICS55 IREF · 10 µA 电流基准 · 0.1.0
 
-`ics55_iref` 使用 [ICS55 BGR](https://github.com/XHTimmo/ics55_ecos_bgr) 的电压作为输入。差分放大器将检测电阻上端调节至 `vin`，再经匹配 PMOS 支路向负载输出电流。检测电阻有 5 位静态修调。设计供电 3.0–3.6 V，工程评估版，未流片签核。
+`ics55_iref` 使用 [ICS55 BGR](https://github.com/XHTimmo/ics55_bgr) 的电压作为输入。差分放大器将检测电阻上端调节至 `vin`，再经匹配 PMOS 支路向负载输出电流。检测电阻有 5 位静态修调。设计供电 3.0–3.6 V，工程评估版，未流片签核。
 
 [SPICE](views/ics55_iref.sp) · [Xschem](views/xschem/ics55_iref.sch) · [符号](views/xschem/ics55_iref.sym) · [综合黑盒](views/ics55_iref.v)
 
