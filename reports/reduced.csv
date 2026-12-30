@@ -1,0 +1,6 @@
+corner,devices,nets,wire_R,wire_C
+typ.reduced,65,53,148,2521
+cbest.reduced,65,53,151,2646
+cworst.reduced,65,53,148,2522
+rcbest.reduced,65,53,148,2526
+rcworst.reduced,65,53,156,2709

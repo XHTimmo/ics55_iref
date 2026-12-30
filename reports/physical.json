@@ -1,0 +1,10 @@
+{
+  "schematic_sha256": "05c136643a27e365c93461fcace93dd45aa4d0cf0de4146ddf0592846cece0c1",
+  "gds_sha256": "f4de78b53da09c473388c79af8ec8cfef7695451633cd018ba4c94068fb83d1b",
+  "width_um": 200.0,
+  "height_um": 147.0,
+  "drc_rules": 629,
+  "ant_rules": 28,
+  "lvs": "match",
+  "erc": 0
+}
